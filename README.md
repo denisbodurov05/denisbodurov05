@@ -74,9 +74,8 @@ I build web interfaces for banking and interactive gaming, with experience in mo
 
 <table align="center">
   <tr>
-    <td align="center"><a href="https://github.com/denisbodurov05"><img src="assets/icons/github.svg" width="40" height="40" alt="GitHub"></a><br>GitHub</td>
-    <td align="center"><a href="https://gitlab.com/denisbodurov"><img src="assets/icons/gitlab.svg" width="40" height="40" alt="GitLab"></a><br>GitLab</td>
-    <td align="center"><a href="https://wagerweave.com"><img src="assets/icons/wagerweave.svg" width="40" height="40" alt="Wagerweave"></a><br>Wagerweave</td>
+    <td align="center"><a href="https://www.instagram.com/denis_bodurov/"><img src="assets/icons/instagram.svg" width="40" height="40" alt="Instagram"></a><br>Instagram</td>
+    <td align="center"><a href="https://www.linkedin.com/in/denis-bodurov-26b403267"><img src="assets/icons/linkedin.svg" width="40" height="40" alt="LinkedIn"></a><br>LinkedIn</td>
     <td align="center"><a href="mailto:denisbodurov@protonmail.com"><img src="assets/icons/email.svg" width="40" height="40" alt="Email"></a><br>Email</td>
   </tr>
 </table>
