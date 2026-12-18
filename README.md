@@ -7,11 +7,11 @@ I build web interfaces for banking and interactive gaming, with experience in mo
 
 ## Selected work
 
-| Project | About | Stack |
-| --- | --- | --- |
-| **[Wagerweave](https://wagerweave.com)** · [source](https://github.com/denisbodurov05/wagerweave) | iGaming platform monorepo with an RGS server, per-game Go math engines over gRPC, React frontends, and a Next.js backoffice. | Go · gRPC · React · Next.js |
-| **[Findr](https://github.com/denisbodurov05/findr)** | Find products in a store and plan the route between them. | React Native · Spring Boot · PostgreSQL |
-| **[Fitness App](https://github.com/denisbodurov05/fitness-app)** | Cross-platform fitness project built with Expo and TypeScript. | Expo · React Native · TypeScript |
+<a href="https://wagerweave.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-wagerweave-dark.svg"><img src="assets/work-wagerweave-light.svg" alt="Wagerweave — iGaming platform monorepo with an RGS server, per-game Go math engines over gRPC, React frontends, and a Next.js backoffice" width="100%"></picture></a>
+
+<a href="https://github.com/denisbodurov05/findr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-findr-dark.svg"><img src="assets/work-findr-light.svg" alt="Findr — find products in a store and plan the route between them" width="100%"></picture></a>
+
+<a href="https://github.com/denisbodurov05/fitness-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-fitness-dark.svg"><img src="assets/work-fitness-light.svg" alt="Fitness App — cross-platform fitness project built with Expo and TypeScript" width="100%"></picture></a>
 
 ## Experience
 
@@ -30,4 +30,4 @@ I build web interfaces for banking and interactive gaming, with experience in mo
 
 ## Links
 
-[Wagerweave](https://wagerweave.com) · [GitLab](https://gitlab.com/denisbodurov) · [Email](mailto:denisbodurov@protonmail.com)
+[Wagerweave](https://wagerweave.com) · [Wagerweave source](https://github.com/denisbodurov05/wagerweave) · [GitLab](https://gitlab.com/denisbodurov) · [Email](mailto:denisbodurov@protonmail.com)

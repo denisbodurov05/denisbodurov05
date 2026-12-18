@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" fill="none" role="img" aria-label="Fitness App — cross-platform fitness project built with Expo and TypeScript">
+  <rect x="0.5" y="0.5" width="879" height="183" rx="16" fill="#1f1c19" stroke="#3a332c"/>
+  <clipPath id="prev"><rect x="18" y="18" width="248" height="148" rx="10"/></clipPath>
+    <g clip-path="url(#prev)">
+      <rect x="18" y="18" width="248" height="148" fill="#355747"/>
+      <rect x="18" y="18" width="248" height="148" fill="url(#fit-grid)"/>
+      <g transform="translate(9.86 18) scale(0.5286)">
+        <pattern id="fit-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity=".07"/></pattern>
+      <g transform="translate(182 21) rotate(13 68 118) scale(.87)">
+        <rect width="157" height="274" rx="25" fill="#182e24" stroke="#6b947b" stroke-width="2"/>
+        <rect x="55" y="13" width="47" height="9" rx="4.5" fill="#0c1c15"/>
+        <text x="17" y="54" fill="#dcead9" font-size="10" font-family="monospace">TRAINING / 01</text>
+        <rect x="15" y="66" width="127" height="114" rx="10" fill="#274436"/>
+        <circle cx="78.5" cy="122" r="36" stroke="#477358" stroke-width="7"/>
+        <circle cx="78.5" cy="122" r="36" stroke="#d6f18c" stroke-width="7" stroke-dasharray="165 226" stroke-linecap="round" transform="rotate(-90 78.5 122)"/>
+        <path d="M65 122h8l4-10 5 19 5-9h6" stroke="#d6f18c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="15" y="190" width="127" height="41" rx="9" fill="#274436"/>
+        <path d="M29 216v-10m13 10v-6m13 6v-12m13 12v-17m13 17v-8m13 8v-12m13 12v-18m13 18v-22" stroke="#a3c995" stroke-width="5" stroke-linecap="round"/>
+        <path d="M63 252h31" stroke="#91ad98" stroke-width="3" stroke-linecap="round"/>
+      </g>
+      </g>
+    </g>
+    <rect x="18.5" y="18.5" width="247" height="147" rx="9.5" fill="none" stroke="rgba(255,255,255,.14)"/>
+  <text x="288" y="40" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#f56b49">MOBILE APP</text>
+  <text x="288" y="76" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="-1" fill="#f8f6f1">Fitness App<tspan fill="#f56b49">.</tspan></text>
+  <text x="288" y="102" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a89f95">Cross-platform fitness project built with Expo and TypeScript.</text>
+  <rect x="288" y="136" width="46" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="297.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">Expo</text>
+    <rect x="341" y="136" width="101" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="350.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">React Native</text>
+    <rect x="449" y="136" width="87" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="458.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">TypeScript</text>
+  <circle cx="836" cy="93" r="17" fill="none" stroke="#3a332c"/>
+    <path d="M832.5 97.5 840 90M833 89.5h7.5V97" fill="none" stroke="#f8f6f1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
