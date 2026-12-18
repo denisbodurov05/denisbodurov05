@@ -11,8 +11,6 @@ I build web interfaces for banking and interactive gaming, with experience in mo
 
 <a href="https://github.com/denisbodurov05/findr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-findr-dark.svg"><img src="assets/work-findr-light.svg" alt="Findr — find products in a store and plan the route between them" width="100%"></picture></a>
 
-<a href="https://github.com/denisbodurov05/fitness-app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-fitness-dark.svg"><img src="assets/work-fitness-light.svg" alt="Fitness App — cross-platform fitness project built with Expo and TypeScript" width="100%"></picture></a>
-
 ## Experience
 
 **Zetta Hosting Solutions** — Software Developer · Aug 2024 – Present
@@ -23,11 +21,57 @@ I build web interfaces for banking and interactive gaming, with experience in mo
 
 ## Toolkit
 
-- **Web & mobile** — TypeScript, JavaScript, React, Next.js, Angular, React Native, Expo, Material UI, TanStack
-- **Backend & data** — NestJS, Go, gRPC, Kafka, PostgreSQL, Redis, Docker
-- **Game development** — Phaser, PixiJS
-- **Personal projects** — Java, Spring Boot
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript"><br>TypeScript</td>
+    <td align="center"><img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript"><br>JavaScript</td>
+    <td align="center"><img src="assets/icons/react.svg" width="48" height="48" alt="React"><br>React</td>
+    <td align="center"><img src="assets/icons/nextjs.svg" width="48" height="48" alt="Next.js"><br>Next.js</td>
+    <td align="center"><img src="assets/icons/angular.svg" width="48" height="48" alt="Angular"><br>Angular</td>
+    <td align="center"><img src="assets/icons/reactnative.svg" width="48" height="48" alt="React Native"><br>React Native</td>
+    <td align="center"><img src="assets/icons/expo.svg" width="48" height="48" alt="Expo"><br>Expo</td>
+  </tr>
+</table>
 
-## Links
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/icons/mui.svg" width="48" height="48" alt="Material UI"><br>Material UI</td>
+    <td align="center"><img src="assets/icons/tanstack.svg" width="48" height="48" alt="TanStack"><br>TanStack</td>
+    <td align="center"><img src="assets/icons/nestjs.svg" width="48" height="48" alt="NestJS"><br>NestJS</td>
+    <td align="center"><img src="assets/icons/go.svg" width="48" height="48" alt="Go"><br>Go</td>
+    <td align="center"><img src="assets/icons/grpc.svg" width="48" height="48" alt="gRPC"><br>gRPC</td>
+    <td align="center"><img src="assets/icons/kafka.svg" width="48" height="48" alt="Kafka"><br>Kafka</td>
+  </tr>
+</table>
 
-[Wagerweave](https://wagerweave.com) · [Wagerweave source](https://github.com/denisbodurov05/wagerweave) · [GitLab](https://gitlab.com/denisbodurov) · [Email](mailto:denisbodurov@protonmail.com)
+<table align="center">
+  <tr>
+    <td align="center"><img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL"><br>PostgreSQL</td>
+    <td align="center"><img src="assets/icons/redis.svg" width="48" height="48" alt="Redis"><br>Redis</td>
+    <td align="center"><img src="assets/icons/docker.svg" width="48" height="48" alt="Docker"><br>Docker</td>
+    <td align="center"><img src="assets/icons/phaser.svg" width="48" height="48" alt="Phaser"><br>Phaser</td>
+    <td align="center"><img src="assets/icons/pixijs.svg" width="48" height="48" alt="PixiJS"><br>PixiJS</td>
+    <td align="center"><img src="assets/icons/java.svg" width="48" height="48" alt="Java"><br>Java</td>
+    <td align="center"><img src="assets/icons/springboot.svg" width="48" height="48" alt="Spring Boot"><br>Spring Boot</td>
+  </tr>
+</table>
+
+## GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=denisbodurov05&amp;hide_border=true&amp;background=1F1C19&amp;border=3A332C&amp;stroke=3A332C&amp;ring=F56B49&amp;fire=F56B49&amp;currStreakNum=F8F6F1&amp;sideNums=F8F6F1&amp;currStreakLabel=F56B49&amp;sideLabels=A89F95&amp;dates=A89F95">
+    <img src="https://streak-stats.demolab.com?user=denisbodurov05&amp;hide_border=true&amp;background=F8F6F1&amp;border=DED8CE&amp;stroke=DED8CE&amp;ring=C44227&amp;fire=C44227&amp;currStreakNum=211E1B&amp;sideNums=211E1B&amp;currStreakLabel=C44227&amp;sideLabels=625B54&amp;dates=625B54" alt="GitHub streak stats for denisbodurov05 — total contributions, current streak, and longest streak" height="195">
+  </picture>
+</p>
+
+## Contact
+
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://github.com/denisbodurov05"><img src="assets/icons/github.svg" width="48" height="48" alt="GitHub"></a><br>GitHub</td>
+    <td align="center"><a href="https://gitlab.com/denisbodurov"><img src="assets/icons/gitlab.svg" width="48" height="48" alt="GitLab"></a><br>GitLab</td>
+    <td align="center"><a href="https://wagerweave.com"><img src="assets/icons/wagerweave.svg" width="48" height="48" alt="Wagerweave"></a><br>Wagerweave</td>
+    <td align="center"><a href="mailto:denisbodurov@protonmail.com"><img src="assets/icons/email.svg" width="48" height="48" alt="Email"></a><br>Email</td>
+  </tr>
+</table>
