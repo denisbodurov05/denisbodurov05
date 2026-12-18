@@ -28,26 +28,31 @@ I build web interfaces for banking and interactive gaming, with experience in mo
     <td align="center"><img src="assets/icons/react.svg" width="40" height="40" alt="React"><br>React</td>
     <td align="center"><img src="assets/icons/nextjs.svg" width="40" height="40" alt="Next.js"><br>Next.js</td>
     <td align="center"><img src="assets/icons/angular.svg" width="40" height="40" alt="Angular"><br>Angular</td>
-    <td align="center"><img src="assets/icons/reactnative.svg" width="40" height="40" alt="React Native"><br>React Native</td>
-    <td align="center"><img src="assets/icons/expo.svg" width="40" height="40" alt="Expo"><br>Expo</td>
   </tr>
 </table>
 
 <table align="center">
   <tr>
+    <td align="center"><img src="assets/icons/reactnative.svg" width="40" height="40" alt="React Native"><br>React Native</td>
+    <td align="center"><img src="assets/icons/expo.svg" width="40" height="40" alt="Expo"><br>Expo</td>
     <td align="center"><img src="assets/icons/mui.svg" width="40" height="40" alt="Material UI"><br>Material UI</td>
     <td align="center"><img src="assets/icons/tanstack.svg" width="40" height="40" alt="TanStack"><br>TanStack</td>
     <td align="center"><img src="assets/icons/nestjs.svg" width="40" height="40" alt="NestJS"><br>NestJS</td>
-    <td align="center"><img src="assets/icons/go.svg" width="40" height="40" alt="Go"><br>Go</td>
-    <td align="center"><img src="assets/icons/grpc.svg" width="40" height="40" alt="gRPC"><br>gRPC</td>
-    <td align="center"><img src="assets/icons/kafka.svg" width="40" height="40" alt="Kafka"><br>Kafka</td>
   </tr>
 </table>
 
 <table align="center">
   <tr>
+    <td align="center"><img src="assets/icons/go.svg" width="40" height="40" alt="Go"><br>Go</td>
+    <td align="center"><img src="assets/icons/grpc.svg" width="40" height="40" alt="gRPC"><br>gRPC</td>
+    <td align="center"><img src="assets/icons/kafka.svg" width="40" height="40" alt="Kafka"><br>Kafka</td>
     <td align="center"><img src="assets/icons/postgresql.svg" width="40" height="40" alt="PostgreSQL"><br>PostgreSQL</td>
     <td align="center"><img src="assets/icons/redis.svg" width="40" height="40" alt="Redis"><br>Redis</td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
     <td align="center"><img src="assets/icons/docker.svg" width="40" height="40" alt="Docker"><br>Docker</td>
     <td align="center"><img src="assets/icons/phaser.svg" width="40" height="40" alt="Phaser"><br>Phaser</td>
     <td align="center"><img src="assets/icons/pixijs.svg" width="40" height="40" alt="PixiJS"><br>PixiJS</td>
