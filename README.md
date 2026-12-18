@@ -7,7 +7,7 @@
 
 <a href="https://wagerweave.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-wagerweave-v2-dark.svg"><img src="assets/work-wagerweave-v2-light.svg" alt="Wagerweave — iGaming platform monorepo with an RGS server, per-game Go math engines over gRPC, React frontends, and a Next.js backoffice" width="100%"></picture></a>
 
-<a href="https://github.com/denisbodurov05/findr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-findr-dark.svg"><img src="assets/work-findr-light.svg" alt="Findr — find products in a store and plan the route between them" width="100%"></picture></a>
+<a href="https://github.com/denisbodurov05/findr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-findr-v2-dark.svg"><img src="assets/work-findr-v2-light.svg" alt="Findr — find products in a store and plan the route between them" width="100%"></picture></a>
 
 ## Experience
 
