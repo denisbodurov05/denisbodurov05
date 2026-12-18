@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 184" width="880" height="184" fill="none" role="img" aria-label="Findr — built for the Schwartz IT Hackathon 2024 to find products in a store and plan the route between them">
+  <rect x="0.5" y="0.5" width="879" height="183" rx="16" fill="#1f1c19" stroke="#3a332c"/>
+  <clipPath id="prev"><rect x="18" y="18" width="248" height="148" rx="10"/></clipPath>
+    <g clip-path="url(#prev)">
+      <rect x="18" y="18" width="248" height="148" fill="#3c315c"/>
+      <rect x="18" y="18" width="248" height="148" fill="url(#f-grid)"/>
+      <g transform="translate(9.86 18) scale(0.5286)">
+        <pattern id="f-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#bdb7fb" stroke-opacity=".2"/></pattern>
+      <g transform="translate(75 22) rotate(-9 175 110)">
+        <rect width="350" height="230" rx="20" fill="#30294f" stroke="#9b8ad6"/>
+        <rect x="12" y="12" width="326" height="206" rx="12" fill="url(#f-grid)" stroke="#a198ca" stroke-opacity=".36"/>
+        <g fill="#5a4d85" stroke="#8776b0">
+          <rect x="42" y="41" width="49" height="65" rx="5"/><rect x="115" y="41" width="23" height="65" rx="5"/>
+          <rect x="161" y="41" width="68" height="34" rx="5"/><rect x="255" y="41" width="46" height="72" rx="5"/>
+          <rect x="42" y="134" width="48" height="51" rx="5"/><rect x="116" y="152" width="61" height="33" rx="5"/>
+          <rect x="203" y="113" width="26" height="72" rx="5"/><rect x="256" y="145" width="45" height="40" rx="5"/>
+        </g>
+        <path d="M61 120h94a10 10 0 0 0 10-10v-5a10 10 0 0 1 10-10h53a14 14 0 0 1 14 14v8a13 13 0 0 0 13 13h48" stroke="#ffd498" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="61" cy="120" r="8" fill="#ffd498" stroke="#30294f" stroke-width="3"/>
+        <circle cx="303" cy="130" r="8" fill="#ffd498" stroke="#30294f" stroke-width="3"/>
+      </g>
+      </g>
+    </g>
+    <rect x="18.5" y="18.5" width="247" height="147" rx="9.5" fill="none" stroke="rgba(255,255,255,.14)"/>
+  <text x="288" y="40" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.4" fill="#f56b49">MOBILE APP + API</text>
+  <text x="288" y="76" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="28" letter-spacing="-1" fill="#f8f6f1">Findr<tspan fill="#f56b49">.</tspan></text>
+  <text x="288" y="102" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a89f95">Built for the Schwartz IT Hackathon 2024 — find products</text>
+    <text x="288" y="122" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#a89f95">in a store and plan the route between them.</text>
+  <rect x="288" y="136" width="101" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="297.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">React Native</text>
+    <rect x="396" y="136" width="46" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="405.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">Expo</text>
+    <rect x="449" y="136" width="46" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="458.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">Java</text>
+    <rect x="502" y="136" width="94" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="511.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">Spring Boot</text>
+    <rect x="603" y="136" width="87" height="24" rx="5" fill="none" stroke="#4a4038"/>
+    <text x="612.5" y="152" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#a89f95">PostgreSQL</text>
+  <circle cx="836" cy="93" r="17" fill="none" stroke="#3a332c"/>
+    <path d="M832.5 97.5 840 90M833 89.5h7.5V97" fill="none" stroke="#f8f6f1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

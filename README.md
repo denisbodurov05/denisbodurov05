@@ -7,7 +7,7 @@
 
 <a href="https://wagerweave.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-wagerweave-v2-dark.svg"><img src="assets/work-wagerweave-v2-light.svg" alt="Wagerweave — iGaming platform monorepo with an RGS server, per-game Go math engines over gRPC, React frontends, and a Next.js backoffice" width="100%"></picture></a>
 
-<a href="https://github.com/denisbodurov05/findr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-findr-v3-dark.svg"><img src="assets/work-findr-v3-light.svg" alt="Findr — hackathon project to find products in a store and plan the route between them" width="100%"></picture></a>
+<a href="https://github.com/denisbodurov05/findr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-findr-v3-dark.svg"><img src="assets/work-findr-v3-light.svg" alt="Findr — built for the Schwartz IT Hackathon 2024 to find products in a store and plan the route between them" width="100%"></picture></a>
 
 ## Experience
 
