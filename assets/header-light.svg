@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 236" width="880" height="236" role="img" aria-label="Denis Bodurov — Software Developer, Sofia, Bulgaria">
+  <rect x="0.5" y="0.5" width="879" height="235" rx="18" fill="#f8f6f1" stroke="#ded8ce"/>
+
+  <g transform="translate(768 116)">
+    <circle r="74" fill="#f56b49" opacity=".08"/>
+    <circle r="88" fill="none" stroke="#c44227" stroke-opacity=".35" stroke-width="1" stroke-dasharray="2 6"/>
+    <g fill="none" stroke="#c44227" stroke-width="2.2">
+      <ellipse rx="56" ry="25"/>
+      <ellipse rx="56" ry="25" transform="rotate(60)"/>
+      <ellipse rx="56" ry="25" transform="rotate(120)"/>
+    </g>
+    <g fill="none" stroke="#f56b49" stroke-width="1.4" opacity=".9">
+      <ellipse rx="38" ry="17" transform="rotate(30)"/>
+      <ellipse rx="38" ry="17" transform="rotate(90)"/>
+      <ellipse rx="38" ry="17" transform="rotate(150)"/>
+    </g>
+    <circle r="3.5" fill="#c44227"/>
+  </g>
+  <path d="M664 40h16M672 32v16" stroke="#c44227" stroke-width="1.2" opacity=".45"/>
+  <path d="M842 174h16M850 166v16" stroke="#c44227" stroke-width="1.2" opacity=".45"/>
+
+  <g font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.6" fill="#625b54">
+    <circle cx="58" cy="50" r="4" fill="#c44227"/>
+    <text x="72" y="54" fill="#c44227">SOFTWARE DEVELOPER</text>
+  </g>
+
+  <text x="54" y="140" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="76" letter-spacing="-3.4" fill="#211e1b">Denis Bodurov<tspan fill="#c44227">.</tspan></text>
+
+  <g font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#625b54">
+    <text x="56" y="196">SOFIA, BULGARIA · WEB · MOBILE · BACKEND</text>
+  </g>
+</svg>
