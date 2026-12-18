@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 258" width="880" height="258" fill="none" role="img" aria-label="Denis Bodurov — Software Developer. I build web interfaces for banking and interactive gaming, with experience in mobile and backend development. Based in Sofia, Bulgaria.">
+  <defs>
+    <clipPath id="tile"><rect x="650" y="39" width="180" height="180" rx="16"/></clipPath>
+    <pattern id="grid" x="650" y="39" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#f56b49" stroke-opacity=".14"/></pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="257" rx="18" fill="#1f1c19" stroke="#3a332c"/>
+
+  <g clip-path="url(#tile)">
+    <rect x="650" y="39" width="180" height="180" fill="#2a211c"/>
+    <rect x="650" y="39" width="180" height="180" fill="url(#grid)"/>
+    
+    <g stroke="#f56b49" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M698.0 98.0C709.0 98.0 709.0 113.0 719.0 113.0"/>
+      <path d="M698.0 160.0C709.0 160.0 709.0 145.0 719.0 145.0"/>
+      <path d="M761.0 129.0H768.0a5 5 0 0 0 5-5V88.0a5 5 0 0 1 5-5H782.0"/>
+      <path d="M761.0 129.0H782.0"/>
+      <path d="M761.0 129.0H768.0a5 5 0 0 1 5 5V170.0a5 5 0 0 0 5 5H782.0"/>
+    </g>
+    <g fill="#f56b49">
+      <circle cx="720.0" cy="113.0" r="1.5"/>
+      <circle cx="720.0" cy="145.0" r="1.5"/>
+      <circle cx="782.0" cy="83.0" r="1.5"/>
+      <circle cx="782.0" cy="129.0" r="1.5"/>
+      <circle cx="782.0" cy="175.0" r="1.5"/>
+    </g>
+    
+    
+      <rect x="662.0" y="87.0" width="36" height="22" rx="6" fill="#342a22" stroke="#5a463b"/>
+      <circle cx="670.0" cy="98.0" r="2.3" fill="#f56b49"/>
+      <path d="M677.0 98.0h13" stroke="#b9aa9c" stroke-width="1.8" stroke-linecap="round"/>
+    
+      <rect x="662.0" y="149.0" width="36" height="22" rx="6" fill="#342a22" stroke="#5a463b"/>
+      <circle cx="670.0" cy="160.0" r="2.3" fill="#f56b49"/>
+      <path d="M677.0 160.0h13" stroke="#b9aa9c" stroke-width="1.8" stroke-linecap="round"/>
+    
+    
+      <rect x="782.0" y="75.0" width="36" height="16" rx="5" fill="#342a22" stroke="#5a463b"/>
+      <text x="800.0" y="85.5" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="700" font-size="6.8" text-anchor="middle" fill="#f56b49">GO</text>
+    
+      <rect x="782.0" y="121.0" width="36" height="16" rx="5" fill="#342a22" stroke="#5a463b"/>
+      <text x="800.0" y="131.5" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="700" font-size="6.8" text-anchor="middle" fill="#f56b49">GO</text>
+    
+      <rect x="782.0" y="167.0" width="36" height="16" rx="5" fill="#342a22" stroke="#5a463b"/>
+      <text x="800.0" y="177.5" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="700" font-size="6.8" text-anchor="middle" fill="#f56b49">GO</text>
+    
+    <rect x="719" y="106" width="42" height="46" rx="10" fill="#f56b49"/>
+    <text x="740.0" y="128.0" font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-weight="700" font-size="10" letter-spacing=".4" text-anchor="middle" fill="#1f1c19">RGS</text>
+    <circle cx="734.0" cy="138.0" r="1.5" fill="#1f1c19" fill-opacity=".85"/>
+    <circle cx="740.0" cy="138.0" r="1.5" fill="#1f1c19" fill-opacity=".55"/>
+    <circle cx="746.0" cy="138.0" r="1.5" fill="#1f1c19" fill-opacity=".3"/>
+  </g>
+  <rect x="650.5" y="39.5" width="179" height="179" rx="15.5" fill="none" stroke="#4a382e"/>
+
+  <g font-family="'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.6" fill="#a89f95">
+    <circle cx="58" cy="48" r="4" fill="#f56b49"/>
+    <text x="72" y="52" fill="#f56b49">SOFTWARE DEVELOPER</text>
+  </g>
+
+  <text x="54" y="134" font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-weight="800" font-size="76" letter-spacing="-3.4" fill="#f8f6f1">Denis Bodurov<tspan fill="#f56b49">.</tspan></text>
+
+  <g font-family="Manrope, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#a89f95">
+    <text x="56" y="186">I build web interfaces for banking and interactive gaming,</text>
+    <text x="56" y="209">with experience in mobile and backend development. Based in Sofia, Bulgaria.</text>
+  </g>
+</svg>
