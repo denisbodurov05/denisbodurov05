@@ -23,36 +23,36 @@ I build web interfaces for banking and interactive gaming, with experience in mo
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript"><br>TypeScript</td>
-    <td align="center"><img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript"><br>JavaScript</td>
-    <td align="center"><img src="assets/icons/react.svg" width="48" height="48" alt="React"><br>React</td>
-    <td align="center"><img src="assets/icons/nextjs.svg" width="48" height="48" alt="Next.js"><br>Next.js</td>
-    <td align="center"><img src="assets/icons/angular.svg" width="48" height="48" alt="Angular"><br>Angular</td>
-    <td align="center"><img src="assets/icons/reactnative.svg" width="48" height="48" alt="React Native"><br>React Native</td>
-    <td align="center"><img src="assets/icons/expo.svg" width="48" height="48" alt="Expo"><br>Expo</td>
+    <td align="center"><img src="assets/icons/typescript.svg" width="40" height="40" alt="TypeScript"><br>TypeScript</td>
+    <td align="center"><img src="assets/icons/javascript.svg" width="40" height="40" alt="JavaScript"><br>JavaScript</td>
+    <td align="center"><img src="assets/icons/react.svg" width="40" height="40" alt="React"><br>React</td>
+    <td align="center"><img src="assets/icons/nextjs.svg" width="40" height="40" alt="Next.js"><br>Next.js</td>
+    <td align="center"><img src="assets/icons/angular.svg" width="40" height="40" alt="Angular"><br>Angular</td>
+    <td align="center"><img src="assets/icons/reactnative.svg" width="40" height="40" alt="React Native"><br>React Native</td>
+    <td align="center"><img src="assets/icons/expo.svg" width="40" height="40" alt="Expo"><br>Expo</td>
   </tr>
 </table>
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/icons/mui.svg" width="48" height="48" alt="Material UI"><br>Material UI</td>
-    <td align="center"><img src="assets/icons/tanstack.svg" width="48" height="48" alt="TanStack"><br>TanStack</td>
-    <td align="center"><img src="assets/icons/nestjs.svg" width="48" height="48" alt="NestJS"><br>NestJS</td>
-    <td align="center"><img src="assets/icons/go.svg" width="48" height="48" alt="Go"><br>Go</td>
-    <td align="center"><img src="assets/icons/grpc.svg" width="48" height="48" alt="gRPC"><br>gRPC</td>
-    <td align="center"><img src="assets/icons/kafka.svg" width="48" height="48" alt="Kafka"><br>Kafka</td>
+    <td align="center"><img src="assets/icons/mui.svg" width="40" height="40" alt="Material UI"><br>Material UI</td>
+    <td align="center"><img src="assets/icons/tanstack.svg" width="40" height="40" alt="TanStack"><br>TanStack</td>
+    <td align="center"><img src="assets/icons/nestjs.svg" width="40" height="40" alt="NestJS"><br>NestJS</td>
+    <td align="center"><img src="assets/icons/go.svg" width="40" height="40" alt="Go"><br>Go</td>
+    <td align="center"><img src="assets/icons/grpc.svg" width="40" height="40" alt="gRPC"><br>gRPC</td>
+    <td align="center"><img src="assets/icons/kafka.svg" width="40" height="40" alt="Kafka"><br>Kafka</td>
   </tr>
 </table>
 
 <table align="center">
   <tr>
-    <td align="center"><img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL"><br>PostgreSQL</td>
-    <td align="center"><img src="assets/icons/redis.svg" width="48" height="48" alt="Redis"><br>Redis</td>
-    <td align="center"><img src="assets/icons/docker.svg" width="48" height="48" alt="Docker"><br>Docker</td>
-    <td align="center"><img src="assets/icons/phaser.svg" width="48" height="48" alt="Phaser"><br>Phaser</td>
-    <td align="center"><img src="assets/icons/pixijs.svg" width="48" height="48" alt="PixiJS"><br>PixiJS</td>
-    <td align="center"><img src="assets/icons/java.svg" width="48" height="48" alt="Java"><br>Java</td>
-    <td align="center"><img src="assets/icons/springboot.svg" width="48" height="48" alt="Spring Boot"><br>Spring Boot</td>
+    <td align="center"><img src="assets/icons/postgresql.svg" width="40" height="40" alt="PostgreSQL"><br>PostgreSQL</td>
+    <td align="center"><img src="assets/icons/redis.svg" width="40" height="40" alt="Redis"><br>Redis</td>
+    <td align="center"><img src="assets/icons/docker.svg" width="40" height="40" alt="Docker"><br>Docker</td>
+    <td align="center"><img src="assets/icons/phaser.svg" width="40" height="40" alt="Phaser"><br>Phaser</td>
+    <td align="center"><img src="assets/icons/pixijs.svg" width="40" height="40" alt="PixiJS"><br>PixiJS</td>
+    <td align="center"><img src="assets/icons/java.svg" width="40" height="40" alt="Java"><br>Java</td>
+    <td align="center"><img src="assets/icons/springboot.svg" width="40" height="40" alt="Spring Boot"><br>Spring Boot</td>
   </tr>
 </table>
 
@@ -69,9 +69,9 @@ I build web interfaces for banking and interactive gaming, with experience in mo
 
 <table align="center">
   <tr>
-    <td align="center"><a href="https://github.com/denisbodurov05"><img src="assets/icons/github.svg" width="48" height="48" alt="GitHub"></a><br>GitHub</td>
-    <td align="center"><a href="https://gitlab.com/denisbodurov"><img src="assets/icons/gitlab.svg" width="48" height="48" alt="GitLab"></a><br>GitLab</td>
-    <td align="center"><a href="https://wagerweave.com"><img src="assets/icons/wagerweave.svg" width="48" height="48" alt="Wagerweave"></a><br>Wagerweave</td>
-    <td align="center"><a href="mailto:denisbodurov@protonmail.com"><img src="assets/icons/email.svg" width="48" height="48" alt="Email"></a><br>Email</td>
+    <td align="center"><a href="https://github.com/denisbodurov05"><img src="assets/icons/github.svg" width="40" height="40" alt="GitHub"></a><br>GitHub</td>
+    <td align="center"><a href="https://gitlab.com/denisbodurov"><img src="assets/icons/gitlab.svg" width="40" height="40" alt="GitLab"></a><br>GitLab</td>
+    <td align="center"><a href="https://wagerweave.com"><img src="assets/icons/wagerweave.svg" width="40" height="40" alt="Wagerweave"></a><br>Wagerweave</td>
+    <td align="center"><a href="mailto:denisbodurov@protonmail.com"><img src="assets/icons/email.svg" width="40" height="40" alt="Email"></a><br>Email</td>
   </tr>
 </table>
