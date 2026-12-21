@@ -13,8 +13,8 @@
 
 **Zetta Hosting Solutions** — Software Developer · Aug 2024 – Present
 
-- **Nedbank (Fintech)** — React frontends and TypeScript backend for banking software, including event-driven services on Kafka.
-- **iGaming** — Casino game frontends with Angular, Phaser, and PixiJS; back-office dashboards with Angular and NestJS.
+- **Nedbank (Fintech)** — React and React Native frontends, TypeScript backend, and event-driven services on Kafka.
+- **iGaming** — Casino game frontends with TypeScript, Angular, Phaser, and PixiJS; back-office dashboards with Angular and NestJS.
 - **Core banking** — React frontends for internal projects, with TypeScript, Material UI, and TanStack.
 
 ## Toolkit
@@ -45,12 +45,13 @@
     <td align="center"><img src="assets/icons/grpc.svg" width="40" height="40" alt="gRPC"><br>gRPC</td>
     <td align="center"><img src="assets/icons/kafka.svg" width="40" height="40" alt="Kafka"><br>Kafka</td>
     <td align="center"><img src="assets/icons/postgresql.svg" width="40" height="40" alt="PostgreSQL"><br>PostgreSQL</td>
-    <td align="center"><img src="assets/icons/redis.svg" width="40" height="40" alt="Redis"><br>Redis</td>
+    <td align="center"><img src="assets/icons/mongodb.svg" width="40" height="40" alt="MongoDB"><br>MongoDB</td>
   </tr>
 </table>
 
 <table align="center">
   <tr>
+    <td align="center"><img src="assets/icons/redis.svg" width="40" height="40" alt="Redis"><br>Redis</td>
     <td align="center"><img src="assets/icons/docker.svg" width="40" height="40" alt="Docker"><br>Docker</td>
     <td align="center"><img src="assets/icons/phaser.svg" width="40" height="40" alt="Phaser"><br>Phaser</td>
     <td align="center"><img src="assets/icons/pixijs.svg" width="40" height="40" alt="PixiJS"><br>PixiJS</td>
